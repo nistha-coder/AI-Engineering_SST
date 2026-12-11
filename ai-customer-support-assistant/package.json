@@ -1,0 +1,19 @@
+{
+  "name": "ai-customer-support-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "check:gemini": "node scripts/check-gemini.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "dotenv": "^17.0.0",
+    "express": "^5.1.0"
+  }
+}
