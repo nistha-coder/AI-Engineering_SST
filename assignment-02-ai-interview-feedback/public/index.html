@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interview Feedback Studio</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/ui.js"></script>
+</head>
+<body>
+  <main>
+    <header><h1>Interview Feedback Studio</h1><p>Practice a technical question and see what to improve in your answer.</p></header>
+    <div class="workspace">
+      <form class="card">
+        <h2>Practice answer</h2>
+        <div class="pair">
+          <label>Topic<input name="topic" placeholder="JavaScript" required></label>
+          <label>Difficulty<input name="difficulty" placeholder="Beginner" required></label>
+        </div>
+        <label>Interview question<textarea name="question" rows="2" placeholder="What is a closure in JavaScript?" required></textarea></label>
+        <label>Your answer<textarea name="candidateAnswer" rows="5" placeholder="Explain it in your own words…" required></textarea></label>
+        <details>
+          <summary>Add a reference answer (optional)</summary>
+          <label>Reference answer<textarea name="referenceAnswer" rows="3"></textarea></label>
+        </details>
+        <button type="submit">Evaluate answer <span aria-hidden="true">→</span></button>
+      </form>
+      <section class="card feedback" aria-labelledby="feedback-title">
+        <h2 id="feedback-title">Evaluation</h2>
+        <div class="result" aria-live="polite">
+          <p id="status">Submit an answer to see your feedback.</p>
+          <p id="feedback" hidden></p>
+        </div>
+        <p class="note">AI feedback is for practice. Scores are illustrative.</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
