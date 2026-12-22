@@ -1,0 +1,7 @@
+node_modules/
+.env
+.env.*
+!.env.example
+responses.md
+*.log
+.DS_Store
